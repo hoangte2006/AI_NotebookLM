@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic
+
+langchain
+langchain-community
+
+chromadb
+sentence-transformers
+
+pypdf
+
+tqdm

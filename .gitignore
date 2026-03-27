@@ -1,0 +1,6 @@
+venv/
+models/
+db/
+__pycache__/
+*.gguf
+*.sqlite3
